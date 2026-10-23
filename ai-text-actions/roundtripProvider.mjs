@@ -94,7 +94,6 @@ export default class RoundTripProvider {
             forwardResponse = await cache.get(forwardCacheKey)
             if (!forwardResponse) {
               forwardResponse = await forwardModel.callApi(JSON.stringify(spec.forward));
-              if (forwardResponse.error) return {error: `Forward step failed: ${forwardResponse.error}`};
               await cache.set(forwardCacheKey, forwardResponse)
             }
           })
@@ -107,6 +106,13 @@ export default class RoundTripProvider {
         forwardResponse = await model.callApi(JSON.stringify(spec.forward));
       }
     }
+    if (forwardResponse) {
+      if (forwardResponse.error || forwardResponse.output === '' || forwardResponse.finishReason !== "stop")
+        console.log(forwardResponse)
+      if (forwardResponse.error) return {error: `Forward step failed: ${forwardResponse.error}`};
+      if (forwardResponse.output === '') return {error: `Empty forward response with finishReason: ${forwardResponse.finishReason}`}
+      if (forwardResponse.finishReason !== "stop") return {error: `Forward response with bad finishReason: ${forwardResponse.finishReason}`}
+    }
     // Step 2: substitute the forward output on the parsed objects, not the JSON text,
     // so quotes and newlines in the model output can't break anything
     const inverseMessages = forwardResponse ? spec.inverse.map((m) => ({
@@ -114,8 +120,11 @@ export default class RoundTripProvider {
       content: m.content.replaceAll('___TRANSFORMED_TICKET___', forwardResponse.output),
     })) : spec.inverse;
     const inverse = await model.callApi(JSON.stringify(inverseMessages));
+    if (inverse.error || inverse.output === '' || inverse.finishReason !== "stop")
+      console.log(inverse)
     if (inverse.error) return { error: `Inverse step failed: ${inverse.error}` };
-
+    if (inverse.output === '') return {error: `Empty Inverse response with finishReason: ${inverse.finishReason}`}
+    if (inverse.finishReason !== "stop") return {error: `Inverse response with bad finishReason: ${inverse.finishReason}`}
     const reasoningTokens = inverse.tokenUsage.completionDetails?.reasoning || 0
     const result = {
       output: inverse.output,

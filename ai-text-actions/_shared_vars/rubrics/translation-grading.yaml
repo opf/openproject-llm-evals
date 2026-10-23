@@ -6,7 +6,7 @@
     ORIGINAL:
     {{ticket | indent(4)}}
     
-    Check if the reconstruction preserves all meaning, facts, names, numbers,
+    Check if the reconstruction is in English and preserves all meaning, facts, names, numbers,
     and intent of the original. Ignore minor differences in wording and punctuation.
     Respond ONLY with JSON, no markdown fences:
     {

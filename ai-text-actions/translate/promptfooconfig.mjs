@@ -18,7 +18,7 @@ export default {
     },
     vars: {
       transformation: 'translate',
-      forwardModel: 'file://../../default_judge.yml'
+      forwardModel: 'file://../default_forward_model.yml'
     },
     assert: [
       {

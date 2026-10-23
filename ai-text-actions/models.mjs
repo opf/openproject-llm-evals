@@ -106,12 +106,12 @@ if (localKolibri) {
 
 if (localMuse) {
   models.push({
-    label: 'muse-drafter',
+    label: 'muse-local',
     model: 'openai:chat:muse-glimmer',
     config: {
       showThinking: false,
       apiBaseUrl: "http://localhost:8000/v1",
-      passthrough: { reasoning: { enabled: true, strength: "low" }, temperature: 0  },
+      passthrough: { temperature: 0  },
       max_tokens: 16384
     }
   })
