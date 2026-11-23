@@ -6,11 +6,7 @@ export default {
 
   prompts: ['file://prompts/*.yml'],
 
-  providers: models.map(({ label, model, config = {} }) => ({
-    id: 'file://../roundtripProvider.mjs',
-    label,
-    config: { model, ...config },
-  })),
+  providers: models,
 
   defaultTest: {
     options: {
@@ -18,7 +14,6 @@ export default {
     },
     vars: {
       transformation: 'none',
-      forwardModel: 'file://../default_forward_model.yml'
     },
     assert: [
       {

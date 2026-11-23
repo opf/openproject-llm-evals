@@ -1,6 +1,0 @@
-
-id: openrouter:google/gemini-3.8-flash
-config:
-  showThinking: false
-  max_tokens: 16400
-  temperature: 0

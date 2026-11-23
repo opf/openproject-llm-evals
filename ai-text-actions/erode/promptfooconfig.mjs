@@ -6,11 +6,7 @@ export default {
 
   prompts: ['file://prompts/*.yml'],
 
-  providers: models.map(({ label, model, config = {} }) => ({
-    id: 'file://../roundtripProvider.mjs',
-    label,
-    config: { model, ...config },
-  })),
+  providers: models,
 
   defaultTest: {
     options: {
@@ -18,7 +14,6 @@ export default {
     },
     vars: {
       transformation: 'erode',
-      forwardModel: 'file://../default_forward_model.yml'
     },
     assert: [
       {
@@ -31,16 +26,13 @@ export default {
 
   tests: [
     {
-      vars: {
-        ticket: 'file://../_shared_vars/tickets/feat_v1_*.md',
-        template: 'file://../_shared_vars/templates/feat_v1.md',
-      },
-    },
-    {
-      vars: {
-        ticket: 'file://../_shared_vars/tickets/bug_v1_*.md',
-        template: 'file://../_shared_vars/templates/bug_v1.md',
-      },
-    },
-  ],
+      path: "file://../../util/paired_files.js",
+      config: {
+        ticketDir: "ai-text-actions/_shared_vars/tickets",
+        transformedTicketDir: "ai-text-actions/erode/_transformed_tickets",
+        templateDir: "ai-text-actions/_shared_vars/templates",
+        // maxTickets: 1,
+      }
+    }
+  ]
 };

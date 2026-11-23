@@ -1,5 +1,5 @@
 
-id: openrouter:anthropic/claude-sonnet-5.5
+id: openrouter:anthropic/claude-opus-5.5
 config:
   showThinking: false
   max_tokens: 16384

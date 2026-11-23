@@ -1,14 +1,3 @@
-forward:
-- role: system
-  content: |
-    You turn an existing work ticket into braindump style while preserving the information and staying faithful
-    to what is written. Make sure to copy detailed html tags for images and tables properly.
-    Here is the ticket:
-- role: user
-  content: |
-    '{{ticket}}'
-
-inverse:
 - role: system
   content: |
     You sort an existing work package description into a template and tighten the
@@ -73,4 +62,4 @@ inverse:
     {{template}}
 - role: user
   content: |
-    ___TRANSFORMED_TICKET___
+    {{transformed_ticket}}
