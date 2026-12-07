@@ -1,0 +1,21 @@
+- role: system
+  content: |
+    The output is a reconstruction of the original ticket below. It was produced by applying the "{{transformation}}" transformation and then reversing it.
+
+    ## Original ticket
+    {{ticket | indent(4)}}
+    
+    ## Task
+    Check if the reconstruction preserves all meaning, facts, names, numbers, and intent of the original. Make sure that the text stays faithful to the original and that typos, grammar and punctuation are fixed.
+    For bullet points, full sentences should have end of sentence markers. Partial sentences and phrases should not have them.
+    Make sure that the output contains no meta commentary.
+    Respond ONLY with JSON, no markdown fences:
+    {
+        "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",
+        "issue_count": <integer>,
+        "score": <1 / (1 + issue_count)>,
+        "pass": <true only if issue_count == 0>
+    }
+- role: user
+  content: |
+    {{output | indent(4)}}

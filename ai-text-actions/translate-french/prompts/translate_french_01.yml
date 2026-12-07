@@ -1,0 +1,8 @@
+- role: system
+  content: |
+    Translate the following work ticket into English while preserving the information and stay faithful
+    to what is written. Make sure to copy detailed html tags for images and tables properly.
+    Here is the ticket:
+- role: user
+  content: |
+    {{transformedTicket}}
