@@ -4,7 +4,7 @@ import models from '../models.mjs';
 export default {
   description: 'ai-text-actions/style',
 
-  prompts: ['file://prompts/*.yml'],
+  prompts: ['file://prompts/s*.yml'],
 
   providers: models,
 

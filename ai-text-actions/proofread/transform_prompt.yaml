@@ -1,0 +1,7 @@
+- role: system
+  content: |
+    You erode an existing work ticket by introducing a few typing, grammatical and punctuation errors in the text typical of fast typing while preserving all information and staying faithful to what is written. Make sure to copy detailed html tags for images, tables, and mentions as well as any code properly and cleanly.
+    Here is the ticket:
+- role: user
+  content: |
+    '{{ticket}}'

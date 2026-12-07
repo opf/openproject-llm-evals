@@ -33,7 +33,6 @@ _Taken from_  [_https://community.openproject.org/meetings/4274#item-9469_](htt
 
 <img class="image_resized op-uc-image op-uc-image_inline" style="width:646px;" src="/api/v3/attachments/310054/content">
 
-###   
 
 ### Environment information
 

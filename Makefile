@@ -3,10 +3,10 @@ eval-ai-text-actions-structure: PROJECT := ai-text-actions
 eval-ai-text-actions-structure: transform_tickets
 eval-ai-text-actions-structure: eval-single
 
-eval-ai-text-actions-erode: TASK := erode
-eval-ai-text-actions-erode: PROJECT := ai-text-actions
-eval-ai-text-actions-erode: transform_tickets
-eval-ai-text-actions-erode: eval-single
+eval-ai-text-actions-proofread: TASK := proofread
+eval-ai-text-actions-proofread: PROJECT := ai-text-actions
+eval-ai-text-actions-proofread: transform_tickets
+eval-ai-text-actions-proofread: eval-single
 
 eval-ai-text-actions-translate-german: TASK := translate-german
 eval-ai-text-actions-translate-german: PROJECT := ai-text-actions
@@ -31,7 +31,7 @@ eval-ai-text-actions-llm-as-a-judge: eval-single
 
 eval-ai-text-actions:
 	$(MAKE) eval-ai-text-actions-structure
-	$(MAKE) eval-ai-text-actions-erode
+	$(MAKE) eval-ai-text-actions-proofread
 	$(MAKE) eval-ai-text-actions-translate
 	$(MAKE) eval-ai-text-actions-style
 

@@ -23,6 +23,8 @@
       wider/wieder.
     - HTML entities in prose: &quot; becomes ", &amp; becomes &, &#39; becomes
       ', &nbsp; becomes a space.
+    - Punctuation in bullet points: full sentences should have end of sentence 
+      markers. Partial sentences or phrases should not have them. 
 
     DO NOT TOUCH
     - Word choice, sentence structure, order and length. Anything you would

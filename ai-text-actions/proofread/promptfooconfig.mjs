@@ -2,18 +2,18 @@ import models from '../models.mjs';
 
 /** @type {import('promptfoo').UnifiedConfig} */
 export default {
-  description: 'ai-text-actions/erode',
+  description: 'ai-text-actions/proofread',
 
-  prompts: ['file://prompts/*.yml'],
+  prompts: ['file://prompts/p*.yml'],
 
   providers: models,
 
   defaultTest: {
     options: {
-      rubricPrompt: 'file://../_shared_vars/rubrics/erode-grading.yaml'
+      rubricPrompt: 'file://../_shared_vars/rubrics/proofread-grading.yaml'
     },
     vars: {
-      transformation: 'erode',
+      transformation: 'slop typing',
     },
     assert: [
       {
@@ -29,7 +29,7 @@ export default {
       path: "file://../../util/paired_files.js",
       config: {
         ticketDir: "ai-text-actions/_shared_vars/tickets",
-        transformedTicketDir: "ai-text-actions/erode/_transformed_tickets",
+        transformedTicketDir: "ai-text-actions/proofread/_transformed_tickets",
         templateDir: "ai-text-actions/_shared_vars/templates",
         // maxTickets: 1,
       }

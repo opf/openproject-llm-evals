@@ -2,11 +2,12 @@
   content: |
     The output is a version of the original ticket with improved style.
     
-    ORIGINAL:
+    ## Original ticket
     {{ticket | indent(4)}}
     
-    Check if the improved version preserves all meaning, facts, names, numbers,
-    and intent of the original. Ignore differences in wording, punctuation, writing style. 
+    ## Task
+    Check if the improved version preserves all meaning, facts, names, numbers, and intent of the original. Small differences in wording, punctuation, writing style, and tone are okay.
+    Make sure that the output contains no meta commentary.
     Respond ONLY with JSON, no markdown fences:
     {
         "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",

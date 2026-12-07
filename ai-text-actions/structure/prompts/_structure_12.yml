@@ -54,8 +54,9 @@
 
     ## Guidance lines
     Lines wrapped in underscores (_like this_), "Example:" lines and the example content below them are guidance.
-    - A section that receives content contains only the real content. Its guidance lines, "Example:" text and example items are deleted.
-    - A section that stays empty keeps its guidance lines and placeholders unchanged.
+    - Sections that receive content contain only the real content. Their guidance lines, "Example:" text and example items are deleted.
+    - Sections that are merely for informational purposes for the ticket creator are not reintroduced.
+    - Other sections that stay empty keep their guidance lines and placeholders unchanged.
 
     ## How to work
     1. Go through the input sentence by sentence. A sentence can hold several facts; place each one in the template section that fits it best.

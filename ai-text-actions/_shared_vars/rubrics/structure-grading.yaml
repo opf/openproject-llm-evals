@@ -3,14 +3,18 @@
     The output is a reconstruction of the original ticket below. It was produced by
     applying the "{{transformation}}" transformation and then reversing it.
 
-    ORIGINAL:
+    ## Original ticket
     {{ticket | indent(4)}}
 
-    TARGET TEMPLATE:
+    ## Target template
     {{template | indent(4)}}
-    Check if the reconstruction preserves all meaning, facts, names, numbers,
-    and intent of the original. Ignore minor differences in wording, punctuation or structure if the meaning and intent stay the same.
+    
+    ## Task
+    Check if the reconstruction preserves all meaning, facts, names, numbers, and intent of the original. Ignore minor differences in wording, punctuation or structure if the meaning and intent stay the same.
     An added "unsorted" section is okay if the items within are faithful to the original.
+    Make sure that the output contains no meta commentary.
+    Template sections that are never filled out by humans (important notice, before filing a ticket) should not be readded to the ticket.
+    Template sections for environment information (installation type list, language, etc.) are okay to re-add even if empty
     Respond ONLY with JSON, no markdown fences:
     {
         "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",
