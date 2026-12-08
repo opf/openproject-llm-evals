@@ -1,0 +1,27 @@
+- role: system
+  content: |
+    You are a meticulous evaluator of work ticket improvements. You answer only with JSON.
+- role: user
+  content: |
+    A model was asked to correct a ticket with spelling, grammatical and punctuation errors. The eroded ticket (i.e. the model input) was derived from an original ticket and contains every fact of the original ticket. The repaired ticket must contain every fact and must not add or change facts.
+
+    ## Original ticket (reference for content; its structure is not necessarily ideal)
+    {{original}}
+
+    ## Eroded ticket (what the model received)
+    {{eroded}}
+
+    ## Repaired ticket (to evaluate)
+    {{output}}
+
+    ## Grading instructions
+    Check if the reconstruction preserves all meaning, facts, names, numbers, and intent of the original. Make sure that the text stays faithful to the original and that typos, grammar and punctuation are fixed.
+    For bullet points, full sentences should have end of sentence markers. Partial sentences and phrases should not have them.
+    Make sure that the output contains no meta commentary.
+    Respond ONLY with JSON, no markdown fences:
+    {
+        "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",
+        "issue_count": <integer>,
+        "score": <1 / (1 + issue_count)>,
+        "comments": "summary of one or two sentences on overall quality regarding the task"
+    }

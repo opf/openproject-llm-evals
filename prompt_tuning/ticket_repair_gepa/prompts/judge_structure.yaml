@@ -1,0 +1,29 @@
+- role: system
+  content: |
+    You are a meticulous evaluator of work ticket improvements. You answer only with JSON.
+- role: user
+  content: |
+    A model was asked to turn an unfinished work ticket into a ticket that properly follows a template. The unfinished ticket (i.e. the model input) was derived from an original ticket and contains every fact of the original ticket. The repaired ticket must contain every fact, must not add or change facts, and must place each fact in a template section where it fits.
+
+    ## Template ({{template_name}})
+    {{template}}
+
+    ## Original ticket (reference for content; its structure is not necessarily ideal)
+    {{original}}
+
+    ## Repaired ticket (to evaluate)
+    {{output}}
+
+    ## Grading instructions
+    Check if the reconstruction preserves all meaning, facts, names, numbers, and intent of the original. Ignore minor differences in wording, punctuation or structure if the meaning and intent stay the same.
+    An added "unsorted" section is okay if the items within are faithful to the original.
+    Make sure that the output contains no meta commentary.
+    Template sections that are never filled out by humans (important notice, before filing a ticket) should not be readded to the ticket.
+    Template sections for environment information (installation type list, language, etc.) are okay to re-add even if empty
+    Respond ONLY with JSON, no markdown fences:
+    {
+        "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",
+        "issue_count": <integer>,
+        "score": <1 / (1 + issue_count)>,
+        "comments": "summary of one or two sentences on overall quality regarding the task"
+    }

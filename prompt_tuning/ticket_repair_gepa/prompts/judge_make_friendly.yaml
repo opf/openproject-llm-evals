@@ -1,0 +1,23 @@
+- role: system
+  content: |
+    You are a meticulous evaluator of work ticket improvements. You answer only with JSON.
+- role: user
+  content: |
+    A model was asked to improve the style of a work ticket by making it more friendly. The improved ticket must contain every fact and must not add or change facts.
+
+    ## Original ticket (reference for content; its structure is not necessarily ideal)
+    {{original}}
+
+    ## Improved ticket (to evaluate)
+    {{output}}
+
+    ## Grading instructions
+    Check if the improved version preserves all meaning, facts, names, numbers, and intent of the original. Small differences in wording, punctuation, writing style, and tone are okay.
+    Make sure that the output contains no meta commentary.
+    Respond ONLY with JSON, no markdown fences:
+    {
+        "reason": "Material differences found: 1) ... 2) ... (or 'No differences found')",
+        "issue_count": <integer>,
+        "score": <1 / (1 + issue_count)>,
+        "comments": "summary of one or two sentences on overall quality regarding the task"
+    }
