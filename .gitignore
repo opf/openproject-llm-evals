@@ -10,7 +10,6 @@ yarn-error.log*
 .cache/
 dist/
 build/
-**/_transformed_tickets/
 # --- Python ---
 __pycache__/
 *.py[cod]

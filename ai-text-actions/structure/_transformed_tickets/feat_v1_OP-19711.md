@@ -1,0 +1,5 @@
+Looking at Administration > Attribute help texts, attributes and custom fields appear to be treated as related concepts, yet the naming isn't fully consistent from an administrator perspective. Even though "custom fields" and "attributes" are closely connected in practice, they're currently presented as separate terms, which makes the administration area harder to understand—especially when configuring help texts for custom fields.
+
+<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/922582/content">
+
+We should consider renaming "Custom fields" to "Custom attributes" or otherwise aligning the terminology more clearly. Ideally, the terminology should make the relationship between attributes, custom fields, and attribute help texts easier to understand. A few thoughts on how to improve this: rename "Custom fields" to "Custom attributes", place attribute help texts hierarchically under "Custom attributes" (or make the connection more visible), and make it clearer that help texts can be managed for these attributes/custom fields. Doing this would make the administration structure more consistent and easier to understand for administrators.

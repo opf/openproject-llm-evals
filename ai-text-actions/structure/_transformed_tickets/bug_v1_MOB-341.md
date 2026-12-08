@@ -1,0 +1,3 @@
+Logged in on Mobile Android (running v.1.2.0-alpha (253)) and opened a work package. When I scrolled down to an empty spent time field (showing 0h), I noticed that the help text button isn't clickable—tapping on it just pops up a message saying the field is read-only, the exact same behavior as tapping on the field itself. The help text button really should be clickable here.
+
+<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/398180/content">

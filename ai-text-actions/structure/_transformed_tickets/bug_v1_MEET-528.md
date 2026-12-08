@@ -1,0 +1,5 @@
+When you create a new template, save it, and then delete it (either from the template index page or from the 3 dot menu on the template itself), the user gets redirected to the Meetings index page. Instead, the user should be redirected to the Template index page.
+
+<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/919577/content">
+
+Seeing this on Windows using Firefox, running OpenProject 17.2.0 with core build [9aa1d43faba4557e3f7517bc6740f29c1c5d1b03](https://qa.openproject-stage.com/external_redirect?url=https%3A%2F%2Fgithub.com%2Fopf%2Fopenproject%2Fcommits%2F9aa1d43faba4557e3f7517bc6740f29c1c5d1b03) and product version [b9937e8d570f6e6dda12198c84bb11f98ef855c5](https://qa.openproject-stage.com/external_redirect?url=https%3A%2F%2Fgithub.com%2Fopf%2Fsaas-openproject%2Fcommits%2Fb9937e8d570f6e6dda12198c84bb11f98ef855c5).

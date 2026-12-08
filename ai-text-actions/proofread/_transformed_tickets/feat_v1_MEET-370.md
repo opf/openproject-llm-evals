@@ -1,0 +1,13 @@
+**As** a meeting orgnaiser
+**I want to** make sure peopel are aware a meeting is cancelled
+**so that** we avoid misunderstandigs and time waste
+
+**Context**
+
+Cancelation emails currently look like this and parsing them can be dificult if the project name is very long:
+
+<img class="image_resized op-uc-image op-uc-image_inline" style="width:531px;" src="/api/v3/attachments/726097/content">
+
+**Acceptance criteria**
+
+*   Meeting emails shows more prominenty that its about a meeting cancellation

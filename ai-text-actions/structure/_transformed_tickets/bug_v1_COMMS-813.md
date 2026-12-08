@@ -1,0 +1,5 @@
+If you log in and open a document that has content on the page, then go to the bottom of the page and add a workpackage link, there's an issue with the menu. Clicking the link makes the menu appear, and when you click the Change size option, the dropdown is not entirely visible. Expected behavior is that the dropdown should be entirely visible.
+
+<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/921735/content">
+
+Testing on Chrome with OpenProject 17.5.0 — Core build [91e885845d84cd0d88a2a6bd485a79c3c9951e8d](https://qa.openproject-stage.com/external_redirect?url=https%3A%2F%2Fgithub.com%2Fopf%2Fopenproject%2Fcommit%2F91e885845d84cd0d88a2a6bd485a79c3c9951e8d), Product version [162437036e3417a33fe5bd3fd4771c1a0019966a](https://qa.openproject-stage.com/external_redirect?url=https%3A%2F%2Fgithub.com%2Fopf%2Fsaas-openproject%2Fcommit%2F162437036e3417a33fe5bd3fd4771c1a0019966a).
