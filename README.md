@@ -20,7 +20,7 @@ cp .env.example .env
 
 Here are the available evals:
 * `make eval-ai-text-actions-structure`
-* `make eval-ai-text-actions-erode`
+* `make eval-ai-text-actions-proofread`
 * `make eval-ai-text-actions-translate`
 * `make eval-ai-text-actions-style`
 * `make eval-ai-text-acitons` # executes all of the above
