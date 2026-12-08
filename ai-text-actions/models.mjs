@@ -129,9 +129,13 @@ if (opQwen) {
       apiBaseUrl: "https://llm-stack.openproject-edge.eu/v1",
       // apiBaseUrl: "http://localhost:8000/v1",
       passthrough: { temperature: 0.2, chat_template_kwargs: { enable_thinking: allReasoning }},
-      max_tokens: 8192
+      max_tokens: 8192,
+      headers: {
+        "X-Feature-Id": "prompt-eval-and-tuning"
+      }
     }
   })
 }
+
 
 export default models

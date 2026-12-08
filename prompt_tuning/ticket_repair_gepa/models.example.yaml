@@ -27,6 +27,8 @@ models:
       extra_body:
         chat_template_kwargs:
           enable_thinking: false
+      extra_headers:
+        X-Feature-Id: prompt-eval-and-tuning
 
   # Strong model that scores outputs. Should be clearly stronger than the task model.
   judge:
