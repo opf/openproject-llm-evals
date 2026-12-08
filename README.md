@@ -48,7 +48,7 @@ Make sure that you included and test the new judge beforehand on the provided ll
 ## Writing a new eval
 
 Create a new subfolder `eval-name` containing
-* `promptfooconfig.yaml` the main configuration file for a promptfoo test suite
+* `promptfooconfig.yaml` or `promptfooconfig.mjs`, the main configuration file for a promptfoo test suite
 * a `prompts` folder containing chat format prompts in YAML which are more legible than JSON with its single line string limitations
 * a `vars` folder containing subfolders of test variables to reference in your promptfooconfig.yaml. This is really useful in combination with glob patterns (using *).
 * a `README.md` explaining the structure of the specific test suite.
